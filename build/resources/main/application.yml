@@ -1,0 +1,3 @@
+webdriver:
+  edgedriver:
+    path: "C:\\WebDriver\\msedgedriver.exe"
